@@ -39,10 +39,10 @@ Los tickets seguirán la siguiente nomenclatura **#FeatureXX** y estarán enlaza
 
 A continuación se listarán las mejoras a realizar. Si se quiere disponer de una información más amplia, basta con hacer click sobre la mejora.
 
-* Feature01: Implementación de un nuevo método en la clase Point recibe un numero entero por parametro y se lo asigna X, la variable privada de la clase Point.
-* Feature02: Implementación de un nuevo método en la clase DecimalCollection que devuelva un double que será el menor de la colección.
-* Feature03: Implementación de un nuevo método en la clase User que devuelva en mayúsculas el nombre de un objeto User. 
-* Feature04: Implementación de un método (isPropia) en la clase Fraction que devuelva true si la fracción es propia y false si no lo es.
+* [#Feature01](https://github.com/jotaseme/IWVG.SwC.JoseMaria/wiki/%23Feature01): Implementación de un nuevo método en la clase Point recibe un numero entero por parametro y se lo asigna X, la variable privada de la clase Point.
+* [#Feature02](https://github.com/jotaseme/IWVG.SwC.JoseMaria/wiki/%23Feature02): Implementación de un nuevo método en la clase DecimalCollection que devuelva un double que será el menor de la colección.
+* [#Feature03](https://github.com/jotaseme/IWVG.SwC.JoseMaria/wiki/%23Feature03): Implementación de un nuevo método en la clase User que devuelva en mayúsculas el nombre de un objeto User. 
+* [#Feature04](https://github.com/jotaseme/IWVG.SwC.JoseMaria/wiki/%23Feature04): Implementación de un método (isPropia) en la clase Fraction que devuelva true si la fracción es propia y false si no lo es.
 * [#Feature05](https://github.com/jotaseme/IWVG.SwC.JoseMaria/wiki/%23Feature05): Implementación de un método (isEquivalente) en la clase Fractión que devuelva true si la fracción sobre la que se invoca el método desarrollado es equivalente a una fracción que se pasa por parámetro.
 * [#Feature06](https://github.com/jotaseme/IWVG.SwC.JoseMaria/wiki/%23Feature06): Implementación de un método (esMayor) que devolverá true si la fracción sobre la que se invoca el método es mayor que la fracción que se pasa por parámetro y false si ocurre lo contrario.
 
