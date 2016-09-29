@@ -29,7 +29,7 @@ El programador deberá crear una rama local con la cual realizará las modificac
 ### Commits
 
 Para una mejor organización se propone una nomenclatura estandarizada también para los commits. La nomenclatura será 
-**#CNombreClase.NombreMetodo**, es decir, una C seguida del nombre de la clase que se ha modificado concatenada con un punto con el nombre del método implementado.
+**#C:NombreClase.NombreMetodo**, es decir, una C seguida de dos puntos y posteriormente del nombre de la clase que se ha modificado concatenada con un punto con el nombre del método implementado.
 
 ### Tickets
 
