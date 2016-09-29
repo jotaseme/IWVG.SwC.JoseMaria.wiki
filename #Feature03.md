@@ -5,3 +5,5 @@ Para llevarlo a cabo deberá coger el nombre del objeto usuario y aplicar la fun
 > public String UpperCaseName()
 
 El método devolverá un string que contendrá el nombre en mayúsculas de User.
+
+De igual manera el programador encargado de llevar a cabo esta mejora deberá realizar el test correspondiente en la clase UserTest. Una vez haya superado los tests, puede fusionar la rama con develop y hacer un push al repositorio remoto.
