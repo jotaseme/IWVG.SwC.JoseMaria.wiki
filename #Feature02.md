@@ -1,4 +1,4 @@
-Esta mejora se implementará sobre la clase **DecimalCollection** y consiste en desarrollar un método que devuelva el elemento más pequeño de una colección de doubles.
+Esta mejora se implementará sobre la clase **DecimalCollection** y consiste en desarrollar un método que devuelva el elemento más pequeño de una colección de doubles. No recibe parámetros.
 
 > public double lower() 
 
