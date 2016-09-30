@@ -24,7 +24,7 @@ Es necesario que el programador fuerce el commit a la hora de llevar a cabo el m
 
 ### Ramas
 
-El programador deberá crear una rama local con la cual realizará las modificación que le haya sido encomendada. Dicha rama saldrá desde _DEVELOP_ y deberá tener la siguiente nomenclatura **#FeatureXXNombreProgramador**. 
+El programador deberá crear una rama local con la cual realizará la modificación que le haya sido encomendada. Dicha rama saldrá desde _DEVELOP_ y deberá tener la siguiente nomenclatura **#FeatureXXNombreProgramador**. 
 
 ### Commits
 
