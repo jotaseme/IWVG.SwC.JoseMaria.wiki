@@ -22,6 +22,25 @@ El programador deberá responsabilizarse de que su código funcione. Para ello t
 Si se supera el test, el programador podrá fusionar su rama con la rama develop y subir el código mejorado al repositorio remoto. 
 Es necesario que el programador fuerce el commit a la hora de llevar a cabo el merge para poder seguir el flujo de las modificaciones con mayor facilidad.
 
+***
+
+
+### **Pasos a seguir**
+
+1. Hacer un pull del respositorio.
+2. Crear una rama local develop a partir de la rama develop remota.
+3. Crear una rama local siguiendo la nomenclatura de ramas a partir de la rama local develop.
+4. Realizar ampliación.
+5. Realizar test de ampliación.
+6. Comprobar que pasa los test.
+7. Hacer fetch para comprobar si el repositorio remoto ha sufrido cambios.
+ 8. Si los hay, hacer pull para incorporar los cambios de la rama develop remota.
+ 9. Si a raiz de hacer el pull surgen conflictos, resolverlos en otro commit. Una vez resuelto el conflicto, volver a       pasar los tests.
+10. Hacer un push forzando el commit para que quede constancia de la fusión. 
+
+***
+
+
 ### Ramas
 
 El programador deberá crear una rama local con la cual realizará la modificación que le haya sido encomendada. Dicha rama saldrá desde _DEVELOP_ y deberá tener la siguiente nomenclatura **#FeatureXXNombreProgramador**. 
